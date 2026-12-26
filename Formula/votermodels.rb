@@ -1,28 +1,28 @@
 class Votermodels < Formula
   desc "Run, preview and publish Voter Models notebooks"
   homepage "https://votermodels.com"
-  version "0.0.3"
+  version "0.0.4"
 
   depends_on "uv"
 
   on_macos do
     on_arm do
-      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.3/votermodels-darwin-arm64.tar.gz"
-      sha256 "cf5ff7c00715bba718ba1a234acba694f71f691d504387f2f1d8aece79a00e44"
+      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.4/votermodels-darwin-arm64.tar.gz"
+      sha256 "0135243fdf690604cd6911e13c44f5b89e70ba78dfb1063a61c43e69f5b65b7f"
     end
     on_intel do
-      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.3/votermodels-darwin-x64.tar.gz"
-      sha256 "2519503593a737ae5c63a02017013d8b2f556bbdac282118a75e0ed9346f6420"
+      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.4/votermodels-darwin-x64.tar.gz"
+      sha256 "f64e5579ca67f105f151b45b4f8337fa6f5550871ae04396aedd99787e17411e"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.3/votermodels-linux-arm64.tar.gz"
-      sha256 "66c8da68b8ab83b9c9ecaba6e7c689ab2e0c0f552fafc8b3789579a45127b8a4"
+      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.4/votermodels-linux-arm64.tar.gz"
+      sha256 "2ae5289e46eb25d08b567dcb76e27fa4b1cba59634c9fe1b9cb930e7ee7f700f"
     end
     on_intel do
-      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.3/votermodels-linux-x64.tar.gz"
-      sha256 "3ff6989e737956957bddc1c8dfcf5d66af4cdfc290adc34694eed809b143b1ec"
+      url "https://github.com/adriancasares/vm/releases/download/cli-v0.0.4/votermodels-linux-x64.tar.gz"
+      sha256 "6d677f1d6ee08a21fad77866a4fa0bf7828f489b421cdd6715030e2e36ace3cd"
     end
   end
 
